@@ -61,3 +61,7 @@ class APIBase:
 
     def close(self) -> None:
         self.session.close()
+
+'''
+base file for http methods i have written
+'''
